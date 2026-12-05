@@ -20,14 +20,10 @@ uv venv --python 3.8 --seed
 
 source .venv/bin/activate
 
-uv pip install tensorboard numpy==1.35.5
 uv pip install -e ./isaacgym/python
 uv pip install -e ./rsl_rl     # rsl_rl v1.0.
 uv pip install -e ./legged_gym # This repo
-
-uv sync
 ```
-
 
 # Train
 

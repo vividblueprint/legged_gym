@@ -11,5 +11,7 @@ setup(
     description='Isaac Gym environments for Legged Robots',
     install_requires=['isaacgym',
                       'rsl-rl',
+                      'tensorboard',
+                      'numpy==1.23.5',
                       'matplotlib']
 )
