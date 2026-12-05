@@ -29,7 +29,7 @@ uv pip install -e ./legged_gym # This repo
 
 ```bash
 python legged_gym/legged_gym/scripts/train.py \
-    --task a1 \
+    --task go2 \
     --num_envs 4096 \
     --headless
 ```
@@ -38,7 +38,7 @@ python legged_gym/legged_gym/scripts/train.py \
 
 ```bash
 python legged_gym/legged_gym/scripts/play.py \
-    --task a1 \
+    --task go2 \
     --num_envs 1
 ```
 
